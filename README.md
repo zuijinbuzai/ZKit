@@ -6,7 +6,7 @@ ZKit 是运行在 uTools 中的桌面工具箱，集成文件与开发工具、�
 
 [版本与下载](https://github.com/zuijinbuzai/ZKit/releases) · [安装方法](#下载与安装) · [界面预览](#界面预览) · [主要功能](#主要功能)
 
-<a href="assets/介绍图/主页-工具.png"><img src="assets/介绍图/主页-工具.png" alt="ZKit 工具主页，展示日历、时钟、系统状态、最近文件和番茄钟" width="680"></a>
+<a href="https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-工具.png"><img src="assets/介绍图/主页-工具.png" alt="ZKit 工具主页，展示日历、时钟、系统状态、最近文件和番茄钟" width="680"></a>
 
 ## 下载与安装
 
@@ -27,7 +27,7 @@ ZKit 面向 Windows、macOS 和 Linux 上的 uTools 用户。个别功能会随�
 
 | 桌面浮窗 | 倒计时 |
 | :---: | :---: |
-| [![在桌面浮窗面板搜索并添加组件](assets/介绍图/主页-桌面浮窗.png)](assets/介绍图/主页-桌面浮窗.png) | [![用卡片查看多个日期和事件的倒计时](assets/介绍图/主页-倒计时.png)](assets/介绍图/主页-倒计时.png) |
+| [![在桌面浮窗面板搜索并添加组件](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-桌面浮窗.png)](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-桌面浮窗.png) | [![用卡片查看多个日期和事件的倒计时](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-倒计时.png)](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-倒计时.png) |
 
 ### 资讯与行情
 
@@ -35,7 +35,7 @@ ZKit 面向 Windows、macOS 和 Linux 上的 uTools 用户。个别功能会随�
 
 | 资讯热榜 | 自选股看板 |
 | :---: | :---: |
-| [![资讯页的多个来源和热榜卡片](assets/介绍图/主页-资讯.png)](assets/介绍图/主页-资讯.png) | [![按分组查看自选股票的价格和涨跌幅](assets/介绍图/主页-自选股.png)](assets/介绍图/主页-自选股.png) |
+| [![资讯页的多个来源和热榜卡片](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-资讯.png)](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-资讯.png) | [![按分组查看自选股票的价格和涨跌幅](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-自选股.png)](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/主页-自选股.png) |
 
 ### 应用中心
 
@@ -43,7 +43,7 @@ ZKit 面向 Windows、macOS 和 Linux 上的 uTools 用户。个别功能会随�
 
 | 工具 | 游戏 | 资讯 |
 | :---: | :---: | :---: |
-| [![应用中心的效率生活和文件工具分类](assets/介绍图/应用中心-工具.png)](assets/介绍图/应用中心-工具.png) | [![应用中心的策略、棋牌和益智游戏分类](assets/介绍图/应用中心-游戏.png)](assets/介绍图/应用中心-游戏.png) | [![应用中心的综合资讯和社区来源分类](assets/介绍图/应用中心-资讯.png)](assets/介绍图/应用中心-资讯.png) |
+| [![应用中心的效率生活和文件工具分类](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/应用中心-工具.png)](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/应用中心-工具.png) | [![应用中心的策略、棋牌和益智游戏分类](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/应用中心-游戏.png)](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/应用中心-游戏.png) | [![应用中心的综合资讯和社区来源分类](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/应用中心-资讯.png)](https://raw.githubusercontent.com/zuijinbuzai/ZKit/main/assets/介绍图/应用中心-资讯.png) |
 
 ## 主要功能
 
